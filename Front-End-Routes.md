@@ -17,3 +17,7 @@
 **GET** `/transfers/:transferId/`
 
 > Navigates to page showing details of a specific transfer
+
+**GET** `/deposit/`
+
+> Navigates to page allowing user to deposit funds
